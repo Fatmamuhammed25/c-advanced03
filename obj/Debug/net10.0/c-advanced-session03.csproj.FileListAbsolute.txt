@@ -1,0 +1,16 @@
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\bin\Debug\net10.0\c-advanced-session03.exe
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\bin\Debug\net10.0\c-advanced-session03.deps.json
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\bin\Debug\net10.0\c-advanced-session03.runtimeconfig.json
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\bin\Debug\net10.0\c-advanced-session03.runtimeconfig.dev.json
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\bin\Debug\net10.0\c-advanced-session03.dll
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\bin\Debug\net10.0\c-advanced-session03.pdb
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\c-advanced-session03.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\c-advanced-session03.AssemblyInfoInputs.cache
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\c-advanced-session03.AssemblyInfo.cs
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\c-advanced-session03.csproj.CoreCompileInputs.cache
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\c-advanced-session03.dll
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\refint\c-advanced-session03.dll
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\c-advanced-session03.pdb
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\c-advanced-session03.genruntimeconfig.cache
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\ref\c-advanced-session03.dll
+D:\ROUTE\c-advanced-session03\c-advanced-session03\c-advanced-session03\obj\Debug\net10.0\c-advanc.1CD3F796.Up2Date
